@@ -1,0 +1,16 @@
+name: Webhook Debugger & Logger
+website_url: https://apify.com/ar27111994/webhook-debugger-logger
+source_code_url: https://github.com/ar27111994/webhook-debugger-logger
+description: Enterprise-grade tool to testing, debugging, and logging incoming webhooks in real-time. Features SSE streaming, replay, and mock responses.
+licenses:
+  - ISC
+platforms:
+  - Nodejs
+  - Docker
+tags:
+  - software-development-api-management
+  - software-development-testing
+  - automation
+  - monitoring
+depends_3rdparty: false
+demo_url: https://app.arcade.software/share/j4bq45Us5BTZz6Bn9rML
